@@ -4,6 +4,14 @@
 
 Its structure aims to overcome conventional aggregation approaches by considering not only the individual contribution of each variable but also the relationships between them within the evaluated set. This enables applications across different domains requiring the analysis and integration of multiple indicators.
 
+## Summary
+- [Mathematical Model](#mathematical-model)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Tests](#tests)
+- [References](#references)
+
 # Mathematical Model
 
 ANEA consists of seven sequential mathematical stages, in which input values are progressively transformed, weighted, and integrated until a continuous output is obtained.
