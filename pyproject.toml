@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "anea"
+version = "0.1.0"
+description = "Evidence aggregation with adaptive weights and pairwise interactions"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.setuptools]
+packages = ["ANEA", "ANEA.conf", "ANEA.mathematics"]
+package-dir = { "ANEA" = ".", "ANEA.conf" = "conf", "ANEA.mathematics" = "mathematics" }
+
+[tool.setuptools.package-data]
+"ANEA.conf" = ["parameters.toml"]

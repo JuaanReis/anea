@@ -1,0 +1,8 @@
+[parameters]
+sigmoid_steepness = 5
+sigmoid_midpoint = 0.5
+adaptive_weight_coefficient = 0.5
+adaptation_exponent = 2
+interaction_coefficient = 0.5
+output_exponent = 1.5
+stability_epsilon = 1e-9
