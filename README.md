@@ -1,6 +1,6 @@
 ![ANEA Logo](./asset/Logotipo%20Futurista%20ANEA%20em%20Alto%20Contraste%20(1).png)
 
-**ANEA (Adaptive Numerical Evaluation Architecture)** is a mathematical architecture designed to perform adaptive evaluation and aggregation of multiple numerical variables through a composition of nonlinear functions. Its model combines sigmoid normalization, dynamic weight adaptation, weighted aggregation, interaction modeling, and exponential and power transformations, producing a continuous and parameterizable output.
+**ANEA (Adaptive Nonlinear Evidence Aggregation)** is a mathematical architecture designed to perform adaptive evaluation and aggregation of multiple numerical variables through a composition of nonlinear functions. Its model combines sigmoid normalization, dynamic weight adaptation, weighted aggregation, interaction modeling, and exponential and power transformations, producing a continuous and parameterizable output.
 
 Its structure aims to overcome conventional aggregation approaches by considering not only the individual contribution of each variable but also the relationships between them within the evaluated set. This enables applications across different domains requiring the analysis and integration of multiple indicators.
 
